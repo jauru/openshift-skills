@@ -1,0 +1,28 @@
+{
+  "name": "openshift-skills",
+  "owner": {
+    "name": "jauru"
+  },
+  "metadata": {
+    "description": "OpenShift and Kubernetes documentation skills for Copilot CLI",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "openshift-docs",
+      "description": "Search and read OpenShift Container Platform documentation in markdown format",
+      "version": "1.0.0",
+      "source": "./documentation/openshift-docs",
+      "repository": "https://github.com/jauru/openshift-skills",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "kubernetes-docs",
+      "description": "Search and read Kubernetes documentation in markdown format",
+      "version": "1.0.0",
+      "source": "./documentation/kubernetes-docs",
+      "repository": "https://github.com/jauru/openshift-skills",
+      "license": "Apache-2.0"
+    }
+  ]
+}

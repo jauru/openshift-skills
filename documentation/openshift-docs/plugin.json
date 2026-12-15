@@ -1,0 +1,7 @@
+{
+  "name": "openshift-docs",
+  "description": "Search and read OpenShift Container Platform documentation in markdown format",
+  "version": "1.0.0",
+  "repository": "https://github.com/jauru/openshift-skills",
+  "license": "Apache-2.0"
+}
